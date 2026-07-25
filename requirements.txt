@@ -1,0 +1,6 @@
+# Core service, mock self-test, and benchmark use only the Python standard
+# library (http.server, threading, statistics, urllib) — no install needed for
+# those. The dependencies below are ONLY for driving real hardware:
+
+opencv-python>=4.8    # --camera INDEX  (webcam frames)
+pyaudio>=0.2.13       # --mic           (microphone chunks)
